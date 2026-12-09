@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#Data
+data/raw/
+data/processed/
+
+#repomix
+repomix.xml
+repomix-output.xml
+
+#Requirements
+requirements.txt
